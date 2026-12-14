@@ -1,6 +1,7 @@
 # animations
 
-Voice Ludo Party app ki animations. Files **Releases** mein hain (encrypted `.vla`), sirf app inhein khol sakti hai.
+Voice Ludo Party app ki animations (encrypted `.vla`) — sirf app inhein khol sakti hai.
 
-Release tags: `gift`, `dice`, `roomfx`, `entry`, `profilecard`, `car`, `gamefx`
-Link: `https://github.com/kuch-bhi-nhi/animations/releases/download/<tag>/<file>.vla`
+Folders: `gift`, `dice`, `roomfx`, `entry`, `profilecard`, `car`, `gamefx`
+Link: `https://raw.githubusercontent.com/kuch-bhi-nhi/animations/main/<folder>/<file>.vla`
+List: `catalog.json`
